@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
+        .container { padding: 20px; border-radius: 10px; display: inline-block; }
+        .test { background-color: #e0f7fa; border: 2px solid #00bcd4; }
+        .production { background-color: #e8f5e9; border: 2px solid #4caf50; }
+        h1 { margin: 0; }
+    </style>
+</head>
+<body>
+    <div class="container {{ environment.lower() }}">
+        <h1>Student Dashboard</h1>
+        <h2>Environment: {{ environment }}</h2>
+    </div>
+</body>
+</html>
